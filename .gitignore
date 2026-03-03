@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+myenv/
+env/
+
+# Django
+db.sqlite3
+*.log
+local_settings.py
+media/
+staticfiles/
+static_root/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Migrations
+**/migrations/*.py
+!**/migrations/__init__.py
+
+# Project specific
+static/
+media/
